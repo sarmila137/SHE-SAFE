@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SheSafe</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Heatmap -->
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+</head>
+
+<body>
+
+<p style="color:lightgreen; text-align:center;">🟢 System Ready</p>
+
+<div id="fakeScreen">
+  <h2>Calculator</h2>
+  <input type="text" placeholder="0" class="calc-input">
+  <p>Tap 3 times to unlock</p>
+</div>
+
+<div id="realApp" style="display:none;">
+
+  <div class="header">
+    <h1>SheSafe</h1>
+    <p>Stay Protected. Stay Connected.</p>
+  </div>
+
+  <div class="sos-card">
+    <button id="sosBtn">🚨 SOS</button>
+  </div>
+
+  <div class="grid">
+    <button onclick="markSafe()">✅ Safe</button>
+    <button onclick="startTrip()">🚶 Trip</button>
+    <button onclick="addRide()">🚕 Ride</button>
+    <button onclick="reportAlert()">⚠️ Alert</button>
+    <button onclick="fakeCall()">📞 Call</button>
+    <button onclick="toggleHeatmap()">🔥 Heatmap</button>
+  </div>
+
+  <div id="map"></div>
+
+  <div class="status-box">
+    <p id="status">Ready...</p>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
